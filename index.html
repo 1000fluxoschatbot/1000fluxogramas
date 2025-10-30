@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1000+ Fluxogramas de Chatbots Prontos</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="50" r="2" fill="white" opacity="0.1"/></svg>');
+            animation: float 20s linear infinite;
+        }
+
+        @keyframes float {
+            from { transform: translateY(0); }
+            to { transform: translateY(-100px); }
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            position: relative;
+            z-index: 1;
+        }
+
+        h1 {
+            font-size: 3.5em;
+            margin-bottom: 20px;
+            animation: fadeInDown 1s ease;
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .subtitle {
+            font-size: 1.5em;
+            margin-bottom: 30px;
+            opacity: 0.95;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: #ff6b6b;
+            color: white;
+            padding: 20px 50px;
+            font-size: 1.3em;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            cursor: pointer;
+            border: none;
+            font-weight: bold;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+            background: #ff5252;
+        }
+
+        .price {
+            font-size: 2.5em;
+            margin: 20px 0;
+            font-weight: bold;
+        }
+
+        .old-price {
+            text-decoration: line-through;
+            opacity: 0.7;
+            font-size: 0.6em;
+        }
+
+        .features {
+            padding: 80px 20px;
+            background: #f8f9fa;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .feature-icon {
+            font-size: 3em;
+            margin-bottom: 20px;
+        }
+
+        .feature-card h3 {
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            color: #667eea;
+        }
+
+        .categories {
+            padding: 80px 20px;
+            background: white;
+        }
+
+        .categories-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        .category-item {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+            font-weight: bold;
+            transition: transform 0.3s ease;
+        }
+
+        .category-item:hover {
+            transform: scale(1.05);
+        }
+
+        .benefits {
+            padding: 80px 20px;
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+        }
+
+        .benefits-list {
+            list-style: none;
+            margin-top: 40px;
+            font-size: 1.2em;
+        }
+
+        .benefits-list li {
+            padding: 15px;
+            margin: 10px 0;
+            background: rgba(255,255,255,0.1);
+            border-radius: 10px;
+            backdrop-filter: blur(10px);
+        }
+
+        .benefits-list li::before {
+            content: "✓ ";
+            font-weight: bold;
+            margin-right: 10px;
+            font-size: 1.3em;
+        }
+
+        .testimonials {
+            padding: 80px 20px;
+            background: #f8f9fa;
+        }
+
+        .testimonial-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            margin: 20px 0;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .testimonial-author {
+            font-weight: bold;
+            color: #667eea;
+            margin-top: 15px;
+        }
+
+        .guarantee {
+            padding: 80px 20px;
+            background: #667eea;
+            color: white;
+            text-align: center;
+        }
+
+        .guarantee-badge {
+            font-size: 4em;
+            margin: 20px 0;
+        }
+
+        .final-cta {
+            padding: 80px 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-align: center;
+        }
+
+        .countdown {
+            font-size: 2em;
+            margin: 30px 0;
+            font-weight: bold;
+            color: #ff6b6b;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            display: inline-block;
+        }
+
+        h2 {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            margin: 40px 0;
+            flex-wrap: wrap;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 20px;
+        }
+
+        .stat-number {
+            font-size: 3em;
+            font-weight: bold;
+            color: #ff6b6b;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2em;
+            }
+            
+            .subtitle {
+                font-size: 1.2em;
+            }
+
+            .price {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <div class="container">
+            <h1>🤖 1000+ Fluxogramas de Chatbots Prontos</h1>
+            <p class="subtitle">Economize centenas de horas criando chatbots profissionais em minutos</p>
+            <div class="stats">
+                <div class="stat-item">
+                    <div class="stat-number">1000+</div>
+                    <div>Fluxogramas</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">50+</div>
+                    <div>Categorias</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">100%</div>
+                    <div>Editáveis</div>
+                </div>
+            </div>
+            <div class="price">
+                <span class="old-price">R$ 89,90</span><br>
+                R$ 9,99
+            </div>
+            <div style="background: #ff6b6b; display: inline-block; padding: 10px 30px; border-radius: 50px; font-size: 0.5em; margin-bottom: 20px; font-weight: bold;">
+                🔥 89% DE DESCONTO
+            </div>
+            <a href="https://pay.kirvano.com/bfca8e97-a73a-46b9-bc4d-41b9a313515c" class="cta-button">QUERO ACESSO AGORA</a>
+        </div>
+    </div>
+
+    <div class="features">
+        <div class="container">
+            <h2>Por Que Escolher Nossos Fluxogramas?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Implementação Rápida</h3>
+                    <p>Importe e personalize em menos de 5 minutos. Não perca tempo criando do zero.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Comprovadamente Eficazes</h3>
+                    <p>Fluxogramas testados e otimizados para máxima conversão e engajamento.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔄</div>
+                    <h3>100% Compatível</h3>
+                    <p>Funciona com ManyChat, Chatfuel, Dialogflow, WhatsApp Business API e muito mais.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📚</div>
+                    <h3>Documentação Completa</h3>
+                    <p>Cada fluxograma vem com explicações detalhadas e casos de uso.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎨</div>
+                    <h3>Totalmente Personalizável</h3>
+                    <p>Adapte cores, textos, botões e lógica para sua marca e necessidades.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📈</div>
+                    <h3>Atualizações Gratuitas</h3>
+                    <p>Novos fluxogramas adicionados mensalmente sem custo adicional.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="categories">
+        <div class="container">
+            <h2>Mais de 50 Categorias Incluídas</h2>
+            <div class="categories-list">
+                <div class="category-item">🛒 E-commerce</div>
+                <div class="category-item">💼 Vendas</div>
+                <div class="category-item">📞 Suporte ao Cliente</div>
+                <div class="category-item">📅 Agendamentos</div>
+                <div class="category-item">🎓 Educação</div>
+                <div class="category-item">🏥 Saúde</div>
+                <div class="category-item">🏠 Imobiliário</div>
+                <div class="category-item">🍕 Restaurantes</div>
+                <div class="category-item">💪 Fitness</div>
+                <div class="category-item">✈️ Turismo</div>
+                <div class="category-item">💰 Financeiro</div>
+                <div class="category-item">📱 SaaS</div>
+                <div class="category-item">🎉 Eventos</div>
+                <div class="category-item">🚗 Automotivo</div>
+                <div class="category-item">👗 Moda</div>
+                <div class="category-item">🏢 B2B</div>
+                <div class="category-item">📧 Lead Generation</div>
+                <div class="category-item">❓ FAQ Inteligente</div>
+                <div class="category-item">🎁 Promoções</div>
+                <div class="category-item">🔔 Notificações</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="benefits">
+        <div class="container">
+            <h2>O Que Você Vai Receber</h2>
+            <ul class="benefits-list">
+                <li>1000+ fluxogramas profissionais prontos para usar</li>
+                <li>Arquivos em JSON, XML e formatos universais</li>
+                <li>Compatível com ManyChat, Chatfuel, Dialogflow e outros</li>
+                <li>Fluxogramas organizados por categoria e tipo de negócio</li>
+                <li>100% editáveis e personalizáveis</li>
+                <li>Documentação com explicação de cada fluxograma</li>
+                <li>Templates testados e otimizados para conversão</li>
+                <li>Download imediato após a compra</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="testimonials">
+        <div class="container">
+            <h2>O Que Nossos Clientes Dizem</h2>
+            <div class="testimonial-card">
+                <p>"Economizei mais de 80 horas de trabalho! Simplesmente importei os fluxogramas e personalizei para minha loja. As vendas aumentaram 40% no primeiro mês."</p>
+                <p class="testimonial-author">- Marina Silva, E-commerce</p>
+            </div>
+            <div class="testimonial-card">
+                <p>"Como agência, precisávamos entregar chatbots rápido para nossos clientes. Esta biblioteca foi um divisor de águas. Recomendo muito!"</p>
+                <p class="testimonial-author">- Roberto Costa, CEO Agência Digital</p>
+            </div>
+            <div class="testimonial-card">
+                <p>"A qualidade dos fluxogramas é excepcional. Cada detalhe foi pensado. Consegui automatizar 90% do meu atendimento."</p>
+                <p class="testimonial-author">- Juliana Mendes, Consultora</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="guarantee">
+        <div class="container">
+            <div class="guarantee-badge">🛡️</div>
+            <h2>Garantia Incondicional de 30 Dias</h2>
+            <p style="font-size: 1.3em; margin: 20px 0;">Se você não ficar 100% satisfeito com os fluxogramas, devolvemos seu dinheiro sem perguntas. Simples assim.</p>
+        </div>
+    </div>
+
+    <div class="final-cta">
+        <div class="container">
+            <h2>Comece a Criar Chatbots Profissionais Hoje</h2>
+            <p class="subtitle">Oferta especial termina em breve!</p>
+            <div class="countdown">⏰ Garanta seu acesso com 80% de desconto</div>
+            <div class="price">
+                <span class="old-price">R$ 89,90</span><br>
+                Apenas R$ 9,99
+            </div>
+            <div style="background: rgba(255,107,107,0.2); display: inline-block; padding: 10px 30px; border-radius: 50px; font-size: 0.5em; margin-bottom: 20px; font-weight: bold; border: 2px solid #ff6b6b;">
+                🔥 89% DE DESCONTO
+            </div>
+            <a href="https://pay.kirvano.com/bfca8e97-a73a-46b9-bc4d-41b9a313515c" class="cta-button">GARANTIR MEU ACESSO AGORA</a>
+            <p style="margin-top: 20px; opacity: 0.9;">✓ Acesso imediato ✓ Pagamento seguro ✓ Garantia de 30 dias</p>
+        </div>
+    </div>
+</body>
+</html>
